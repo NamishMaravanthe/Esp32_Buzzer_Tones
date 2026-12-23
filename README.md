@@ -4,7 +4,7 @@ A minimal ESP32 sketch that configures GPIO 21 as an output and holds it HIGH.
 
 ## Upload
 
-Open `buzzer/buzzer.ino`, select the ESP32 board and upload. The sketch does not generate a tone or toggle the pin; it simply leaves GPIO 21 HIGH.
+Open `buzzer/buzzer.ino`, select the ESP32 board and upload. The sketch does not generate a tone or toggle the pin(Dont get offended); it simply leaves GPIO 21 HIGH.
 
 ## Hardware note
 
